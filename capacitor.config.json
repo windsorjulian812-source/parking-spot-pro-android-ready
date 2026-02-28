@@ -1,0 +1,6 @@
+{
+  "appId": "com.projecthamster.parkingspot",
+  "appName": "ParkingSpot",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
